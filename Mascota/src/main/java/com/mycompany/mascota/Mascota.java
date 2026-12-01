@@ -25,6 +25,8 @@ static Scanner teclado = new Scanner(System.in);
             especie[posicion] = teclado.nextLine();
         }
         
+        System.out.println("Hola como estas ");
+        
         
     }
 }
