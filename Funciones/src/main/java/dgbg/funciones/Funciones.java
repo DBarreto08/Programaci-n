@@ -63,6 +63,6 @@ public class Funciones {
         System.out.println(nomPok1 + " se enfrenta a " + nomPok2);
         vida = vida - (defensa - ataque);
         System.out.println(nomPok1 + " tiene " + vida );
-        
+        return vida;
     } 
 }
